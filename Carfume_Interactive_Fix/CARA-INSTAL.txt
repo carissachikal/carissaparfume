@@ -1,0 +1,20 @@
+CARFUME INTERACTIVE FIX PACK
+
+Isi:
+- script.js: pengganti script.js lama; memperbaiki pengelolaan keranjang agar data localStorage yang rusak tidak menghentikan seluruh JavaScript, memakai event delegation, dan menambahkan tombol jumlah +/-.
+- carfume-polish.css: tambahan sentuhan visual, hover, fokus keyboard, dan gaya tombol jumlah keranjang.
+
+CARA MEMASANG:
+1. Download dan ekstrak ZIP ini.
+2. Buka GitHub: https://github.com/carissachikal/carissaparfume
+3. Buka file script.js, klik ikon pensil (Edit), hapus isi lama, lalu tempel isi script.js dari ZIP.
+4. Klik Commit changes.
+5. Untuk polesan CSS: buka style.css, klik Edit, lalu tempel isi carfume-polish.css di PALING BAWAH file. Klik Commit changes.
+6. Tunggu GitHub Pages selesai memperbarui website.
+7. Buka https://carfume.my.id/ lalu tekan Ctrl + Shift + R agar browser memuat file terbaru.
+
+CATATAN:
+- Paket ini tidak mengubah nama domain, katalog, harga, atau nomor WhatsApp yang sudah ada di project.
+- Auto-scroll otomatis dinonaktifkan agar halaman tidak bergerak sendiri saat presentasi/demo.
+- Fitur checkout membuka WhatsApp dengan ringkasan pesanan; ini bukan sistem pembayaran online otomatis.
+- Sebelum presentasi, uji tombol cari, filter, Quick View, tambah ke keranjang, +/- jumlah, hapus, dan checkout.
